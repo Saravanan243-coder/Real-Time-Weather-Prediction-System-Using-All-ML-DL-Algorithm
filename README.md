@@ -4,6 +4,12 @@ A full-stack Flask web application that predicts rainfall using **9 Machine Lear
 
 ---
 
+## Dashboard
+
+![Rainfall prediction dashboard](Screenshots/dashboard.png)
+
+Across the 12 saved model evaluations, XGBoost missed the fewest rainy days. It detected 3,376 of 6,341 rainy days (53.2% recall) and missed 2,965. [See the evaluation counts](static/models/xgboost_metrics.json).
+
 ## 🚀 Features
 
 - **Live Weather Data** — Fetches real-time weather data via OpenWeatherMap API for any city (with autocomplete search)
@@ -19,22 +25,21 @@ A full-stack Flask web application that predicts rainfall using **9 Machine Lear
 ## 📸 Screenshots
 
 ### Login Page
-![Login Page](screenshots/login.png)
+![Login Page](Screenshots/login.png)
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+
 
 ### ML Models
-![ML Models](screenshots/ml_models.png)
+![ML Models](Screenshots/ml_models.png)
 
 ### DL Models
-![DL Models](screenshots/dl_models.png)
+![DL Models](Screenshots/dl_models.png)
 
 ### Metrics
-![Metrics](screenshots/metrics.png)
+![Metrics](Screenshots/metrics.png)
 
 ### Predictions
-![Predictions](screenshots/predictions.png)
+![Predictions](Screenshots/predictions.png)
 
 ---
 
