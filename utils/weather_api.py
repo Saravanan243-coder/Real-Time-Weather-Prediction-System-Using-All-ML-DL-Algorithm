@@ -3,7 +3,7 @@ import requests
 from datetime import datetime
 from collections import defaultdict
 
-OWM_API_KEY = os.environ.get('OWM_API_KEY', 'fedd08f01977325150beff4337f14fd4')
+OWM_API_KEY = os.environ.get('fedd08f01977325150beff4337f14fd4')
 
 WIND_DIRECTIONS = ['N', 'NNE', 'NE', 'ENE', 'E', 'ESE', 'SE', 'SSE',
                     'S', 'SSW', 'SW', 'WSW', 'W', 'WNW', 'NW', 'NNW']
